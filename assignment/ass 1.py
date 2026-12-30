@@ -8,20 +8,10 @@ import seaborn as sns
 import math
 import os
 
-# ============================================================
-# DSA0601 - DATA HANDLING AND VISUALIZATION
-# ASSIGNMENT 1 - CO1 (PYTHON)
-# Name: Jashwanth.G.R
-# Register No: 192524384
-# ============================================================
 
 os.makedirs("DSA0601_Charts", exist_ok=True)
 
 sns.set_theme(style="whitegrid", font_scale=0.9)
-
-# ============================================================
-# DATA
-# ============================================================
 
 markets = [f"M{i}" for i in range(1, 11)]
 
@@ -44,11 +34,10 @@ prices = np.array([
 grades = ["B", "A", "A", "B", "A",
           "C", "C", "B", "B", "C"]
 
-# Table 4
+
 tomato_2024 = np.array([22, 35, 18, 41, 27, 15, 30, 24])
 tomato_2025 = np.array([28, 31, 26, 44, 25, 21, 39, 24])
 
-# Table 5
 months = [
     "Jan", "Feb", "Mar", "Apr", "May", "Jun",
     "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
@@ -59,17 +48,16 @@ onion_prices = np.array([
     29, 38, 52, 68, 61, 45
 ])
 
-# Table 6
+
 rainfall = np.array([
     25, 10, 15, 40, 60, 50,
     70, 110, 120, 280, 350, 140
 ])
 
-# Table 7
 directions = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"]
 wind_percentage = np.array([8, 22, 18, 9, 6, 12, 15, 10])
 
-# Table 9
+
 districts = [
     "Chennai", "Coimbatore", "Madurai", "Salem",
     "Tiruchirappalli", "Tirunelveli", "Vellore",
@@ -81,9 +69,7 @@ price_change = np.array([
     -2.2, 25.0, -11.6, 0.4, 16.9
 ])
 
-# ============================================================
-# TASK 1 - FRAME THE QUESTIONS AND SELECT TECHNIQUES
-# ============================================================
+
 
 print("\nTASK 1 - DATA VISUALIZATION REQUIREMENTS")
 
@@ -126,9 +112,6 @@ decision_table = pd.DataFrame({
 print("\nDecision Table")
 print(decision_table.to_string(index=False))
 
-# ============================================================
-# TASK 2 - CLASSIFY DATA AND MAP AESTHETICS
-# ============================================================
 
 print("\nTASK 2 - DATA CLASSIFICATION")
 
@@ -149,7 +132,6 @@ variables = pd.DataFrame({
 
 print(variables.to_string(index=False))
 
-# Five-variable chart
 
 crop_colors = {
     "Vegetables": "#0072B2",
@@ -194,9 +176,7 @@ plt.tight_layout()
 plt.savefig("DSA0601_Charts/task2_market_chart.png")
 plt.show()
 
-# ============================================================
-# TASK 3 - BUILD THE SCALES
-# ============================================================
+
 
 print("\nTASK 3 - SCALE CALCULATIONS")
 
@@ -276,9 +256,6 @@ plt.tight_layout()
 plt.savefig("DSA0601_Charts/task3_scale_chart.png")
 plt.show()
 
-# ============================================================
-# TASK 4 - CARTESIAN COORDINATES AND ASPECT RATIO
-# ============================================================
 
 print("\nTASK 4 - CARTESIAN COORDINATES")
 
@@ -387,9 +364,6 @@ plt.tight_layout()
 plt.savefig("DSA0601_Charts/task4_onion_price.png")
 plt.show()
 
-# ============================================================
-# TASK 5 - NONLINEAR AXES
-# ============================================================
 
 print("\nTASK 5 - NONLINEAR AXES")
 
@@ -480,10 +454,6 @@ plt.annotate(
 plt.tight_layout()
 plt.savefig("DSA0601_Charts/task5_log_axis.png")
 plt.show()
-
-# ============================================================
-# TASK 6 - POLAR COORDINATES
-# ============================================================
 
 print("\nTASK 6 - POLAR COORDINATES")
 
@@ -583,9 +553,7 @@ print(
     "%"
 )
 
-# ============================================================
-# TASK 7 - COLOUR AS A TOOL TO DISTINGUISH
-# ============================================================
+
 
 print("\nTASK 7 - COLOUR DISTINGUISHING")
 
@@ -729,9 +697,7 @@ plt.tight_layout()
 plt.savefig("DSA0601_Charts/task7_revised_palette.png")
 plt.show()
 
-# ============================================================
-# TASK 8 - COLOUR TO REPRESENT DATA VALUES
-# ============================================================
+
 
 print("\nTASK 8 - PRICE CHANGE COLOUR SCALE")
 
@@ -845,9 +811,6 @@ plt.tight_layout()
 plt.savefig("DSA0601_Charts/task8_sequential_colour.png")
 plt.show()
 
-# ============================================================
-# TASK 9 - COLOUR AS A TOOL TO HIGHLIGHT
-# ============================================================
 
 print("\nTASK 9 - HIGHLIGHTING MARKET")
 
@@ -930,10 +893,6 @@ plt.title("Modal Price - M5 Highlighted")
 plt.tight_layout()
 plt.savefig("DSA0601_Charts/task9_highlight.png")
 plt.show()
-
-# ============================================================
-# TASK 10 - TEST EFFECTIVE COLOUR PALETTES
-# ============================================================
 
 print("\nTASK 10 - PALETTE TESTING")
 
@@ -1086,9 +1045,6 @@ except ImportError:
 
     print("pip install colorspacious")
 
-# ============================================================
-# TASK 11 - INTEGRATE, REVISE AND DEFEND THE BULLETIN
-# ============================================================
 
 print("\nTASK 11 - INTEGRATED BULLETIN")
 
@@ -1270,17 +1226,7 @@ with plt.rc_context(STYLE):
 
     plt.show()
 
-# ============================================================
-# FINAL SUMMARY
-# ============================================================
 
-print("\n========================================")
-print("DSA0601 ASSIGNMENT 1 COMPLETED")
-print("Name: Jashwanth.G.R")
-print("Register No: 192524384")
-print("Course: DSA0601")
-print("========================================")
 
-print("\nAll generated charts are saved in:")
-print("DSA0601_Charts")
+
 
